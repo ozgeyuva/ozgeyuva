@@ -1,6 +1,8 @@
-# Hey, I’m Özge 👋
+<h1 align="center">Hey, I’m Özge 👋</h1>
+<p align="center"><strong>Full-Stack Developer &nbsp; · &nbsp; Unity Game Developer</strong></p>
 
-**Full-Stack Developer · Unity Game Developer**
+<p align="center"><img src="https://skillicons.dev/icons?i=js,react,vite,nodejs,express,sqlite" height="42" alt="JavaScript, React, Vite, Node.js, Express, SQLite" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=unity,cs,java,git,github,jest" height="42" alt="Unity, C#, Java, Git, GitHub, Jest" /></p>
 
 I build web apps and games. My favorite part of both is what happens in the split second after you press a button.
 
