@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey, I’m Özge 👋
 
-<!--
-**ozgeyuva/ozgeyuva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer · Unity Game Developer**
 
-Here are some ideas to get you started:
+I build web apps and games. My favorite part of both is what happens in the split second after you press a button.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 On the web
+
+I work across the stack, from the interface you click through to the APIs and data behind it.
+
+[**AI-Assisted Child Development Platform ↗**](https://github.com/ozgeyuva/SENG383---AI-Assisted-Child-Development-Platform) · `JavaScript`
+
+### 🎮 In Unity
+
+I like tuning the little things that make a game feel right, from how a ship turns to the rhythm of each shot.
+
+[**Space SHMUP ↗**](https://github.com/ozgeyuva/SENG216-Space-SHMUP) · A space shoot ’em up built with `Unity` and `C#`
